@@ -78,4 +78,4 @@ This project is developed for portfolio purposes.
 
 **Saishwari Korade**
 
-This version is ideal for GitHub and keeps only the most important information recruiters and evaluators usually look for.
+
