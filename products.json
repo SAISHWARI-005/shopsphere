@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Urban Leather Strap Watch",
+    "description": "Elegant analog watch with genuine leather strap and minimalist dial design",
+    "brand": "Titan",
+    "price": 3899,
+    "discountPercent": 18,
+    "section": "kids",
+    "category": "Watches",
+    "stock": 45,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "tags": "watch,leather,analog,minimalist",
+    "images": "https://th.bing.com/th/id/OPAC.Ze38L73sb13jcA474C474?w=200&h=200&o=5&dpr=1.3&pid=21.1"
+  },{
+    "name": "Floral Summer Midi Dress",
+    "description": "Lightweight floral midi dress perfect for casual summer outings",
+    "brand": "Biba",
+    "price": 2199,
+    "discountPercent": 20,
+    "section": "men",
+    "category": "Clothing",
+    "stock": 38,
+    "isFeatured": false,
+    "isNewArrival": true,
+    "tags": "dress,floral,summer,casual",
+    "images": "https://th.bing.com/th/id/OPAC.CDcmPAGaOdtlUQ474C474?w=114&h=156&c=17&o=5&dpr=1.3&pid=21.1"
+  },
+  {
+    "name": "Polar Shield Sunglasses",
+    "description": "UV-protected polarized sunglasses with durable lightweight frame",
+    "brand": "Fastrack",
+    "price": 1299,
+    "discountPercent": 15,
+    "section": "women",
+    "category": "Eyewear",
+    "stock": 60,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "tags": "sunglasses,polarized,uv-protection,fashion",
+    "images": "https://th.bing.com/th/id/OPAC.khP1jTS85czjDw474C474?w=144&h=144&o=5&dpr=1.3&pid=21.1"
+  }
+]
+  
